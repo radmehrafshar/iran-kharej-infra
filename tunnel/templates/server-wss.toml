@@ -1,0 +1,19 @@
+# Backhaul v0.7.2 - Profile B (V2Ray / X-UI High-Speed Outbound)
+# Role: IRAN Server (wss - NO SMUX to prevent double-mux / HoL blocking)
+
+[server]
+bind_addr = "0.0.0.0:<TUNNEL_PORT>"
+transport = "wss"
+token = "<RANDOM_TOKEN>"
+tls_cert = "/etc/backhaul-xray/certs/server.crt"
+tls_key = "/etc/backhaul-xray/certs/server.key"
+nodelay = true
+keepalive_period = 30
+heartbeat = 20
+channel_size = 4096
+sniffer = false
+web_port = 0
+log_level = "info"
+ports = [
+  "127.0.0.1:8443=127.0.0.1:8443"
+]

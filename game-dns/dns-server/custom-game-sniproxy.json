@@ -1,0 +1,64 @@
+{
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "tag": "sni-80",
+      "listen": "0.0.0.0",
+      "port": 80,
+      "protocol": "dokodemo-door",
+      "settings": { "network": "tcp", "followRedirect": false },
+      "sniffing": { "enabled": true, "destOverride": ["http", "tls"], "routeOnly": false }
+    },
+    {
+      "tag": "sni-443",
+      "listen": "0.0.0.0",
+      "port": 443,
+      "protocol": "dokodemo-door",
+      "settings": { "network": "tcp", "followRedirect": false },
+      "sniffing": { "enabled": true, "destOverride": ["tls", "http"], "routeOnly": false }
+    },
+    {
+      "tag": "sni-42127",
+      "listen": "0.0.0.0",
+      "port": 42127,
+      "protocol": "dokodemo-door",
+      "settings": { "network": "tcp", "followRedirect": false },
+      "sniffing": { "enabled": true, "destOverride": ["tls", "http"], "routeOnly": false }
+    },
+    {
+      "tag": "sni-42230",
+      "listen": "0.0.0.0",
+      "port": 42230,
+      "protocol": "dokodemo-door",
+      "settings": { "network": "tcp", "followRedirect": false },
+      "sniffing": { "enabled": true, "destOverride": ["tls", "http"], "routeOnly": false }
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "game-tunnel-out",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "127.0.0.1",
+            "port": 1140,
+            "users": [
+              {
+                "id": "<XRAY_FAST_UUID>",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none",
+        "sockopt": { "tcpNoDelay": true }
+      }
+    }
+  ]
+}

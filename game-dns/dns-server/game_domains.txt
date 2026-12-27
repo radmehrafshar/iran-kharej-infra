@@ -1,0 +1,90 @@
+# ==============================================================================
+# Sanctioned Gaming Domains List (Suffix-matched by custom_dns.py)
+# Matched A queries return GAME_SNI_PROXY_IP; all other domains forward to Xray.
+# ==============================================================================
+
+# EA / FIFA / EA Sports FC / Apex Legends
+ea.com
+easports.com
+origin.com
+tnt-ea.com
+eamobile.com
+respawn.com
+
+# Xbox Live / Microsoft Gaming
+xboxlive.com
+xbox.com
+xboxservices.com
+xboxab.com
+playfabapi.com
+minecraft.net
+mojang.com
+forzamotorsport.net
+halowaypoint.com
+
+# PlayStation Network (PSN)
+playstation.com
+playstation.net
+sonyentertainmentnetwork.com
+sie.com
+
+# Call of Duty / Activision / Blizzard / Battle.net
+activision.com
+callofduty.com
+demonware.net
+blizzard.com
+battle.net
+bnet.com
+
+# PUBG / Krafton / Tencent Gaming
+pubgmobile.com
+pubg.com
+krafton.com
+igamecj.com
+gcloudsdk.com
+proximabeta.com
+qq.com
+
+# Riot Games (Valorant / League of Legends)
+riotgames.com
+riotcdn.net
+pvp.net
+valorant.com
+leagueoflegends.com
+
+# Epic Games / Fortnite / Rocket League
+epicgames.com
+epicgames.dev
+fortnite.com
+unrealengine.com
+psyonix.com
+easyanticheat.net
+
+# Steam / Valve
+steampowered.com
+steamcommunity.com
+steamstatic.com
+steamcontent.com
+valvesoftware.com
+
+# Rockstar Games (GTA Online / RDR2)
+rockstargames.com
+rsg.sc
+socialclub.rockstargames.com
+
+# Supercell (Clash of Clans / Clash Royale / Brawl Stars)
+supercell.com
+supercell.net
+clashofclans.com
+clashroyale.com
+brawlstars.com
+
+# Ubisoft / Rainbow Six Siege
+ubisoft.com
+ubi.com
+uplay.com
+
+# Nintendo
+nintendo.net
+nintendo.com
+nintendowifi.net

@@ -1,0 +1,25 @@
+# Backhaul v0.7.2 - Profile A (SSH / 2000+ Concurrent Connections)
+# Role: IRAN Server (wssmux)
+
+[server]
+bind_addr = "0.0.0.0:<TUNNEL_PORT>"
+transport = "wssmux"
+token = "<RANDOM_TOKEN>"
+tls_cert = "/etc/backhaul-ssh/certs/server.crt"
+tls_key = "/etc/backhaul-ssh/certs/server.key"
+nodelay = true
+keepalive_period = 30
+heartbeat = 20
+channel_size = 4096
+mux_con = 16
+mux_version = 2
+mux_framesize = 32768
+mux_recievebuffer = 4194304
+mux_streambuffer = 2000000
+sniffer = false
+web_port = 0
+log_level = "info"
+ports = [
+  "22222=127.0.0.1:22222",
+  "2053=127.0.0.1:2053"
+]

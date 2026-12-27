@@ -1,0 +1,17 @@
+# Backhaul v0.7.2 - Profile B (V2Ray / X-UI High-Speed Outbound)
+# Role: FOREIGN Client (wss - NO SMUX to prevent double-mux / HoL blocking)
+
+[client]
+remote_addr = "<IRAN_IP>:<TUNNEL_PORT>"
+edge_ip = ""
+transport = "wss"
+token = "<RANDOM_TOKEN>"
+connection_pool = 16
+aggressive_pool = true
+keepalive_period = 30
+dial_timeout = 10
+retry_interval = 2
+nodelay = true
+sniffer = false
+web_port = 0
+log_level = "info"

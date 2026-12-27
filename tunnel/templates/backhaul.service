@@ -1,0 +1,17 @@
+[Unit]
+Description=Backhaul Tunnel (<PROFILE_NAME> - <ROLE>)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Optional Multi-IP source route (injected automatically if FOREIGN_SRC_IP is set):
+# ExecStartPre=/sbin/ip route replace <IRAN_IP>/32 via <GATEWAY> dev <IFACE> onlink src <FOREIGN_SRC_IP>
+ExecStart=/usr/local/bin/backhaul -c <CONFIG_PATH>
+Restart=always
+RestartSec=3
+LimitNOFILE=1048576
+OOMScoreAdjust=-500
+
+[Install]
+WantedBy=multi-user.target

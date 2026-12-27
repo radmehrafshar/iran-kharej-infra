@@ -1,0 +1,21 @@
+# Backhaul v0.7.2 - Profile A (SSH / 2000+ Concurrent Connections)
+# Role: FOREIGN Client (wssmux)
+
+[client]
+remote_addr = "<IRAN_IP>:<TUNNEL_PORT>"
+edge_ip = ""
+transport = "wssmux"
+token = "<RANDOM_TOKEN>"
+connection_pool = 16
+aggressive_pool = false
+keepalive_period = 30
+dial_timeout = 10
+retry_interval = 2
+nodelay = true
+mux_version = 2
+mux_framesize = 32768
+mux_recievebuffer = 4194304
+mux_streambuffer = 2000000
+sniffer = false
+web_port = 0
+log_level = "info"

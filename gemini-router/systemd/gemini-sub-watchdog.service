@@ -1,0 +1,13 @@
+[Unit]
+Description=Gemini & Antigravity Smart Router Watchdog (Sticky Node + IPSet Sync)
+After=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/gemini-router/router.env
+ExecStart=/opt/gemini-router/.venv/bin/python /opt/gemini-router/gemini_router.py --daemon
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

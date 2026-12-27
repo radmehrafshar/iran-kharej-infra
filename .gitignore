@@ -1,0 +1,36 @@
+# Environment & Secrets
+.env
+.env.local
+*.env
+
+# Certificates & Keys
+*.pem
+*.key
+*.crt
+certs/
+
+# Databases & Runtime State
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.pid
+*.lock
+state/
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

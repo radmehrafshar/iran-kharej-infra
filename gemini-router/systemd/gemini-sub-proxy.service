@@ -1,0 +1,17 @@
+[Unit]
+Description=Gemini & Antigravity Selective Xray Proxy (dokodemo-door 12345/12346)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=gemini-proxy
+Group=gemini-proxy
+AmbientCapabilities=CAP_NET_ADMIN CAP_NET_BIND_SERVICE
+ExecStart=/usr/local/bin/xray run -config /etc/gemini-router/config.json
+Restart=always
+RestartSec=3
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
